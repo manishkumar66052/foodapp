@@ -1,0 +1,92 @@
+/* =============================
+   FoodieHub 2025 Modern Theme
+   ============================= */
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Navbar */
+.navbar {
+  transition: background-color 0.3s;
+}
+.navbar .nav-link {
+  font-weight: 500;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #ffc107 !important;
+}
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1600&q=80')
+    center/cover no-repeat;
+  height: 90vh;
+  position: relative;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.hero div {
+  position: relative;
+  z-index: 2;
+}
+.hero h1,
+.hero p {
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Specials */
+#specials .card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: none;
+  border-radius: 12px;
+}
+#specials .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+.card img {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background-color: #121212;
+  color: #e9ecef;
+}
+body.dark-mode .navbar {
+  background-color: #212529 !important;
+}
+body.dark-mode footer {
+  background-color: #212529;
+}
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: #f8f9fa;
+}
